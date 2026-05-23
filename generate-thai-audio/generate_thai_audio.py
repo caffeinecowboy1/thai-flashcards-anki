@@ -10,7 +10,7 @@ import edge_tts
 INPUT_CSV = "thai_words.csv"
 OUTPUT_DIR = "audio"
 VOICE = "th-TH-PremwadeeNeural"   # Try "th-TH-NiwatNeural" for male voice
-RATE = "-5%"
+RATE = "-75%"
 VOLUME = "+0%"
 PITCH = "+0Hz"
 FILE_NAME_MODE = "id"             # "id" or "slug"

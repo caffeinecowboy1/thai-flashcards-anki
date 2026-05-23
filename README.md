@@ -65,6 +65,22 @@ Expected CSV columns:
 
 Audio values support Anki format like `[sound:glue_1.mp3]`.
 
+## Romanized Thai Tone Marks (Vocab Decks)
+
+For vocab decks (non-`-sentences` decks), romanization uses tone marks on vowels plus hyphenated syllables.
+
+- Mid tone: no mark (example: `pai`)
+- Low tone: grave accent `à` (example: `jàak`)
+- Falling tone: circumflex `â` (example: `nâng`)
+- High tone: acute accent `á` (example: `fáa`)
+- Rising tone: caron `ǎ` (example: `sǎam`)
+
+Style notes:
+
+- Put the tone mark on the vowel of the syllable.
+- Use hyphens to split syllables in multi-syllable words (example: `sà-baai-dii`, `rot-fai fáa`).
+- Keep tone-marked spellings consistent with existing vocab deck entries.
+
 ## Add More Decks (Copy/Paste Friendly)
 
 1. Copy an existing deck folder in `decks/` and rename it (for example: `decks/food/`).
