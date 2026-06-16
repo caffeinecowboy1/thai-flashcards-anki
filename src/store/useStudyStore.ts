@@ -9,6 +9,7 @@ type PersistedState = {
   dailyNewLimit: number
   shuffleSessions: boolean
   studyDirection: StudyDirection
+  pinnedDeckIds: string[]
   progressByDeck: Record<string, DeckProgress>
 }
 
@@ -17,6 +18,7 @@ type StudyStore = PersistedState & {
   setDailyNewLimit: (value: number) => void
   setShuffleSessions: (value: boolean) => void
   setStudyDirection: (value: StudyDirection) => void
+  toggleDeckPinned: (deckId: string) => void
   startSession: (deck: Deck) => void
   rateCard: (deck: Deck, cardId: string, rating: CardRating) => void
   endSession: () => void
@@ -36,10 +38,11 @@ const defaultStats = () => ({
 export const useStudyStore = create<StudyStore>()(
   persist(
     (set, get) => ({
-      version: 2,
+      version: 3,
       dailyNewLimit: 12,
       shuffleSessions: true,
       studyDirection: 'thaiToEnglish',
+      pinnedDeckIds: [],
       progressByDeck: {},
       session: null,
       setDailyNewLimit: (value) => {
@@ -51,6 +54,16 @@ export const useStudyStore = create<StudyStore>()(
       },
       setStudyDirection: (value) => {
         set({ studyDirection: value })
+      },
+      toggleDeckPinned: (deckId) => {
+        set((state) => {
+          const isPinned = state.pinnedDeckIds.includes(deckId)
+          return {
+            pinnedDeckIds: isPinned
+              ? state.pinnedDeckIds.filter((id) => id !== deckId)
+              : [...state.pinnedDeckIds, deckId],
+          }
+        })
       },
       startSession: (deck) => {
         const shuffle = get().shuffleSessions
@@ -137,12 +150,21 @@ export const useStudyStore = create<StudyStore>()(
         dailyNewLimit: state.dailyNewLimit,
         shuffleSessions: state.shuffleSessions,
         studyDirection: state.studyDirection,
+        pinnedDeckIds: state.pinnedDeckIds,
         progressByDeck: state.progressByDeck,
       }),
-      merge: (persisted, current) => ({
-        ...current,
-        ...(persisted as PersistedState),
-      }),
+      merge: (persisted, current) => {
+        const persistedState = persisted as Partial<PersistedState> | undefined
+
+        return {
+          ...current,
+          ...persistedState,
+          version: current.version,
+          pinnedDeckIds: Array.isArray(persistedState?.pinnedDeckIds)
+            ? persistedState.pinnedDeckIds
+            : current.pinnedDeckIds,
+        }
+      },
     },
   ),
 )

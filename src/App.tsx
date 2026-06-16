@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Eye, LogOut, Play, RotateCcw, Volume2 } from 'lucide-react'
+import { Eye, LogOut, Pin, Play, RotateCcw, Volume2 } from 'lucide-react'
 import './App.css'
 import { loadDecks } from './decks/registry'
 import { getDeckStats } from './srs/queue'
@@ -21,19 +21,21 @@ const directionLabels: Record<StudyDirection, string> = {
 
 function App() {
   const decks = useMemo(() => loadDecks(), [])
+  const dailyNewLimit = useStudyStore((state) => state.dailyNewLimit)
   const [selectedDeckId, setSelectedDeckId] = useState<string | null>(null)
   const [showAnswer, setShowAnswer] = useState(false)
-  const [dailyNewLimitDraft, setDailyNewLimitDraft] = useState('')
+  const [dailyNewLimitDraft, setDailyNewLimitDraft] = useState(() => String(dailyNewLimit))
   const audioRef = useRef<HTMLAudioElement | null>(null)
 
-  const dailyNewLimit = useStudyStore((state) => state.dailyNewLimit)
   const shuffleSessions = useStudyStore((state) => state.shuffleSessions)
   const studyDirection = useStudyStore((state) => state.studyDirection)
+  const pinnedDeckIds = useStudyStore((state) => state.pinnedDeckIds)
   const progressByDeck = useStudyStore((state) => state.progressByDeck)
   const session = useStudyStore((state) => state.session)
   const setDailyNewLimit = useStudyStore((state) => state.setDailyNewLimit)
   const setShuffleSessions = useStudyStore((state) => state.setShuffleSessions)
   const setStudyDirection = useStudyStore((state) => state.setStudyDirection)
+  const toggleDeckPinned = useStudyStore((state) => state.toggleDeckPinned)
   const startSession = useStudyStore((state) => state.startSession)
   const rateCard = useStudyStore((state) => state.rateCard)
   const endSession = useStudyStore((state) => state.endSession)
@@ -47,6 +49,16 @@ function App() {
     selectedDeck && currentCard ? progressByDeck[selectedDeck.id]?.[currentCard.id] : undefined
   const activeStudyDirection = session?.studyDirection ?? studyDirection
   const isThaiToEnglish = activeStudyDirection === 'thaiToEnglish'
+  const orderedDecks = useMemo(() => {
+    const decksById = new Map(decks.map((deck) => [deck.id, deck]))
+    const pinnedDecks = pinnedDeckIds.flatMap((deckId) => {
+      const deck = decksById.get(deckId)
+      return deck ? [deck] : []
+    })
+    const pinnedDeckIdSet = new Set(pinnedDeckIds)
+
+    return [...pinnedDecks, ...decks.filter((deck) => !pinnedDeckIdSet.has(deck.id))]
+  }, [decks, pinnedDeckIds])
 
   const handleStart = (deck: Deck) => {
     setSelectedDeckId(deck.id)
@@ -82,10 +94,6 @@ function App() {
     }
     playCurrentAudio()
   }, [currentCardId, currentCard?.audioFile, isThaiToEnglish, showAnswer])
-
-  useEffect(() => {
-    setDailyNewLimitDraft(String(dailyNewLimit))
-  }, [dailyNewLimit])
 
   const commitDailyNewLimit = () => {
     const parsed = Number(dailyNewLimitDraft)
@@ -154,11 +162,24 @@ function App() {
 
       {!session && (
         <section className="deck-grid">
-          {decks.map((deck) => {
+          {orderedDecks.map((deck) => {
             const stats = getDeckStats(deck, progressByDeck[deck.id])
+            const isPinned = pinnedDeckIds.includes(deck.id)
             return (
               <article key={deck.id} className="panel deck-card">
-                <h2>{deck.title}</h2>
+                <div className="deck-card-header">
+                  <h2>{deck.title}</h2>
+                  <button
+                    className={`secondary pin-toggle${isPinned ? ' active' : ''}`}
+                    type="button"
+                    onClick={() => toggleDeckPinned(deck.id)}
+                    aria-pressed={isPinned}
+                    aria-label={`${isPinned ? 'Unpin' : 'Pin'} ${deck.title}`}
+                  >
+                    <Pin size={16} aria-hidden="true" />
+                    {isPinned ? 'Pinned' : 'Pin'}
+                  </button>
+                </div>
                 <p>{deck.description}</p>
                 <div className="stats-row">
                   <span>{stats.due} due</span>
