@@ -1,36 +1,36 @@
 id,english,romanized,thai,literal,note
-time_001_s,I am busy now. Can I call you later?,ton-níi chǎn yûng yùu khǒ thoo glàp ton lǎng dâai mái,ตอนนี้ฉันยุ่งอยู่ ขอโทรกลับตอนหลังได้ไหม,'now' 'I' 'busy' '(ongoing)' 'request' 'call' 'back' 'later' 'can?',target=time_001; sourceDeck=time
-time_002_s,Let us talk later after I finish work.,wái khui ton lǎng lǎng chǎn lôek-ngaan,ไว้คุยตอนหลัง หลังฉันเลิกงาน,'later/for then' 'talk' 'later' 'after' 'I' 'finish' 'work',target=time_002; sourceDeck=time
+time_001_s,I am busy now. Can I call you later?,ton-níi phǒm yûng yùu khǒ thoo glàp ton lǎng dâai mái,ตอนนี้ผมยุ่งอยู่ ขอโทรกลับตอนหลังได้ไหม,'now' 'I' 'busy' '(ongoing)' 'request' 'call' 'back' 'later' 'can?',target=time_001; sourceDeck=time
+time_002_s,Let us talk later after I finish work.,wái khui ton lǎng lǎng phǒm lôek-ngaan,ไว้คุยตอนหลัง หลังผมเลิกงาน,'later/for then' 'talk' 'later' 'after' 'I' 'finish' 'work',target=time_002; sourceDeck=time
 time_003_s,Please eat before taking this medicine.,kà-rú-naa gin yaa gàwn ná,กรุณากินยาก่อนนะ,'please' 'eat/take' 'medicine' 'before' '(softener particle)',target=time_003; sourceDeck=time
-time_004_s,After work I usually go to the gym.,lǎng jàak lôek-ngaan chǎn mâk pai fít-naet,หลังจากเลิกงานฉันมักไปฟิตเนส,'after' 'finish' 'work' 'I' 'usually' 'go' 'gym',target=time_004; sourceDeck=time
+time_004_s,After work I usually go to the gym.,lǎng jàak lôek-ngaan phǒm mâk pai fít-naet,หลังจากเลิกงานผมมักไปฟิตเนส,'after' 'finish' 'work' 'I' 'usually' 'go' 'gym',target=time_004; sourceDeck=time
 time_008_s,We eat first and then go watch a movie.,rao gin khâao gàwn láew gô pai duu nǎng,เรากินข้าวก่อนแล้วก็ไปดูหนัง,'we' 'eat' 'meal/rice' 'first' 'then' 'then/also' 'go' 'watch' 'movie',target=time_008; sourceDeck=time
-time_009_s,Today I am working from a cafe.,wan-níi chǎn tham-ngaan thîi ráan kaa-fae,วันนี้ฉันทำงานที่ร้านกาแฟ,'today' 'I' 'work' 'at' 'coffee shop',target=time_009; sourceDeck=time
-time_010_s,Tomorrow I have a dentist appointment.,phrûng-níi chǎn mii nát gàp than-ta-phâet,พรุ่งนี้ฉันมีนัดกับทันตแพทย์,'tomorrow' 'I' 'have' 'appointment' 'with' 'dentist',target=time_010; sourceDeck=time
+time_009_s,Today I am working from a cafe.,wan-níi phǒm tham-ngaan thîi ráan kaa-fae,วันนี้ผมทำงานที่ร้านกาแฟ,'today' 'I' 'work' 'at' 'coffee shop',target=time_009; sourceDeck=time
+time_010_s,Tomorrow I have a dentist appointment.,phrûng-níi phǒm mii nát gàp than-ta-phâet,พรุ่งนี้ผมมีนัดกับทันตแพทย์,'tomorrow' 'I' 'have' 'appointment' 'with' 'dentist',target=time_010; sourceDeck=time
 time_011_s,Yesterday it rained all day.,muea-wan fǒn tòk tháng wan,เมื่อวานฝนตกทั้งวัน,'yesterday' 'rain' 'fall' 'whole' 'day',target=time_011; sourceDeck=time
-time_012_s,This morning I took the BTS to the office.,cháao-níi chǎn nâng rot-fai fáa pai òf-fít,เช้านี้ฉันนั่งรถไฟฟ้าไปออฟฟิศ,'this morning' 'I' 'ride/sit' 'BTS/skytrain' 'go' 'office',target=time_012; sourceDeck=time
-time_013_s,This afternoon I have a meeting at two.,bàai-níi chǎn mii prà-chum sǒng moong,บ่ายนี้ฉันมีประชุมสองโมง,'this afternoon' 'I' 'have' 'meeting' 'two oclock',target=time_013; sourceDeck=time
+time_012_s,This morning I took the BTS to the office.,cháao-níi phǒm nâng rot-fai fáa pai òf-fít,เช้านี้ผมนั่งรถไฟฟ้าไปออฟฟิศ,'this morning' 'I' 'ride/sit' 'BTS/skytrain' 'go' 'office',target=time_012; sourceDeck=time
+time_013_s,This afternoon I have a meeting at two.,bàai-níi phǒm mii prà-chum sǒng moong,บ่ายนี้ผมมีประชุมสองโมง,'this afternoon' 'I' 'have' 'meeting' 'two oclock',target=time_013; sourceDeck=time
 time_014_s,Are you free this evening for dinner?,yen-níi khun wâang gin khâao gan mái,เย็นนี้คุณว่างกินข้าวกันไหม,'this evening' 'you' 'available' 'eat' 'meal/rice' 'together' '?',target=time_014; sourceDeck=time
-time_015_s,Tonight I will stay home and rest.,khuen-níi chǎn jà yùu bâan láe phák-phòn,คืนนี้ฉันจะอยู่บ้านและพักผ่อน,'tonight' 'I' 'will' 'stay/be' 'home' 'and' 'rest/relax',target=time_015; sourceDeck=time
-time_016_s,I like exercising in the morning.,chǎn châwp òk-gam-lang-gaai ton cháao,ฉันชอบออกกำลังกายตอนเช้า,'I' 'like' 'exercise/work out' 'during' 'morning',target=time_016; sourceDeck=time
+time_015_s,Tonight I will stay home and rest.,khuen-níi phǒm jà yùu bâan láe phák-phòn,คืนนี้ผมจะอยู่บ้านและพักผ่อน,'tonight' 'I' 'will' 'stay/be' 'home' 'and' 'rest/relax',target=time_015; sourceDeck=time
+time_016_s,I like exercising in the morning.,phǒm châwp òk-gam-lang-gaai ton cháao,ผมชอบออกกำลังกายตอนเช้า,'I' 'like' 'exercise/work out' 'during' 'morning',target=time_016; sourceDeck=time
 time_017_s,In the afternoon traffic is usually heavy.,ton bàai rót mâk tìt,ตอนบ่ายรถมักติด,'during afternoon' 'traffic/cars' 'usually' 'stuck',target=time_017; sourceDeck=time
 time_018_s,In the evening this market is very lively.,ton yen dtà-làat níi khon khuek-khak mâak,ตอนเย็นตลาดนี้คนคึกคักมาก,'during evening' 'market' 'this' 'people' 'lively/bustling' 'very',target=time_018; sourceDeck=time
-time_019_s,At night I usually read before sleeping.,ton glaang-khuen chǎn bpòk-gà-dtìi àan nǎng-sǔe gàwn non,ตอนกลางคืนฉันปกติอ่านหนังสือก่อนนอน,'during nighttime' 'I' 'normally' 'read' 'book' 'before' 'sleep',target=time_019; sourceDeck=time
+time_019_s,At night I usually read before sleeping.,ton glaang-khuen phǒm bpòk-gà-dtìi àan nǎng-sǔe gàwn non,ตอนกลางคืนผมปกติอ่านหนังสือก่อนนอน,'during nighttime' 'I' 'normally' 'read' 'book' 'before' 'sleep',target=time_019; sourceDeck=time
 time_020_s,If we leave early we can avoid traffic.,thâa òk jàak bâan reo rao jà lîang rót tìt dâai,ถ้าออกจากบ้านเร็ว เราจะเลี่ยงรถติดได้,'if' 'leave' 'from' 'home' 'early' 'we' 'will' 'avoid' 'traffic jam' 'can',target=time_020; sourceDeck=time
-time_021_s,Sorry I am late because the train was delayed.,khǒ-thôot chǎn maa sǎai phró rot-fai maa cháa,ขอโทษ ฉันมาสายเพราะรถไฟมาช้า,'sorry' 'I' 'come' 'late' 'because' 'train' 'come' 'slow/late',target=time_021; sourceDeck=time
-time_022_s,Tomorrow I have to leave home very early.,phrûng-níi chǎn tông òk jàak bâan reo mâak,พรุ่งนี้ฉันต้องออกจากบ้านเร็วมาก,'tomorrow' 'I' 'must' 'leave' 'from' 'home' 'early' 'very',target=time_022; sourceDeck=time
+time_021_s,Sorry I am late because the train was delayed.,khǒ-thôot phǒm maa sǎai phró rot-fai maa cháa,ขอโทษ ผมมาสายเพราะรถไฟมาช้า,'sorry' 'I' 'come' 'late' 'because' 'train' 'come' 'slow/late',target=time_021; sourceDeck=time
+time_022_s,Tomorrow I have to leave home very early.,phrûng-níi phǒm tông òk jàak bâan reo mâak,พรุ่งนี้ผมต้องออกจากบ้านเร็วมาก,'tomorrow' 'I' 'must' 'leave' 'from' 'home' 'early' 'very',target=time_022; sourceDeck=time
 time_023_s,He arrived very late today.,wan-níi khǎo maa sǎai mâak,วันนี้เขามาสายมาก,'today' 'he/she' 'come' 'late' 'very',target=time_023; sourceDeck=time
-time_024_s,I study Thai every day.,chǎn rian phaa-sǎa thai thúk wan,ฉันเรียนภาษาไทยทุกวัน,'I' 'study' 'Thai language' 'every' 'day',target=time_024; sourceDeck=time
+time_024_s,I study Thai every day.,phǒm rian phaa-sǎa thai thúk wan,ผมเรียนภาษาไทยทุกวัน,'I' 'study' 'Thai language' 'every' 'day',target=time_024; sourceDeck=time
 time_025_s,We visit my grandmother every week.,rao pai yîam yâa thúk aa-thít,เราไปเยี่ยมย่าทุกอาทิตย์,'we' 'go' 'visit' 'grandmother (paternal)' 'every' 'week',target=time_025; sourceDeck=time
-time_026_s,I pay rent every month.,chǎn jàai khâa-hông thúk duean,ฉันจ่ายค่าห้องทุกเดือน,'I' 'pay money' 'room fee/rent' 'every' 'month',target=time_026; sourceDeck=time
+time_026_s,I pay rent every month.,phǒm jàai khâa-hông thúk duean,ผมจ่ายค่าห้องทุกเดือน,'I' 'pay money' 'room fee/rent' 'every' 'month',target=time_026; sourceDeck=time
 time_027_s,She always brings a water bottle with her.,khǎo ao khùat náam maa dûai sà-mǒe,เขาเอาขวดน้ำมาด้วยเสมอ,'he/she' 'bring/take' 'water bottle' 'come' 'along/with' 'always',target=time_027; sourceDeck=time
-time_028_s,I often buy coffee at this shop.,chǎn súeue kaa-fae thîi ráan níi bòi,ฉันซื้อกาแฟที่ร้านนี้บ่อย,'I' 'buy' 'coffee' 'at' 'shop' 'this' 'often',target=time_028; sourceDeck=time
-time_029_s,Sometimes I work from home.,baang thii chǎn tham-ngaan thîi bâan,บางทีฉันทำงานที่บ้าน,'sometimes' 'I' 'work' 'at' 'home',target=time_029; sourceDeck=time
-time_030_s,I rarely eat sweets.,chǎn naan naan thii thǔeng jà gin khà-nǒm wǎan,ฉันนานๆทีถึงจะกินขนมหวาน,'I' 'long-time long-time' 'occasion/time' 'only then' 'will' 'eat' 'sweet snack/dessert',target=time_030; sourceDeck=time
-time_031_s,I have never been to Phuket.,chǎn mâi khoei pai phuu-gèt,ฉันไม่เคยไปภูเก็ต,'I' 'not' 'ever before' 'go' 'Phuket',target=time_031; sourceDeck=time
-time_032_s,I usually wake up at six.,bpòk-gà-dtìi chǎn tùuen hòk moong,ปกติฉันตื่นหกโมง,'normally/usually' 'I' 'wake up' 'six oclock',target=time_032; sourceDeck=time
+time_028_s,I often buy coffee at this shop.,phǒm súeue kaa-fae thîi ráan níi bòi,ผมซื้อกาแฟที่ร้านนี้บ่อย,'I' 'buy' 'coffee' 'at' 'shop' 'this' 'often',target=time_028; sourceDeck=time
+time_029_s,Sometimes I work from home.,baang thii phǒm tham-ngaan thîi bâan,บางทีผมทำงานที่บ้าน,'sometimes' 'I' 'work' 'at' 'home',target=time_029; sourceDeck=time
+time_030_s,I rarely eat sweets.,phǒm naan naan thii thǔeng jà gin khà-nǒm wǎan,ผมนานๆทีถึงจะกินขนมหวาน,'I' 'long-time long-time' 'occasion/time' 'only then' 'will' 'eat' 'sweet snack/dessert',target=time_030; sourceDeck=time
+time_031_s,I have never been to Phuket.,phǒm mâi khoei pai phuu-gèt,ผมไม่เคยไปภูเก็ต,'I' 'not' 'ever before' 'go' 'Phuket',target=time_031; sourceDeck=time
+time_032_s,I usually wake up at six.,bpòk-gà-dtìi phǒm tùuen hòk moong,ปกติผมตื่นหกโมง,'normally/usually' 'I' 'wake up' 'six oclock',target=time_032; sourceDeck=time
 time_033_s,Can you say that again?,phûut ìik thii dâai mái,พูดอีกทีได้ไหม,'speak' 'again' 'one time' 'can?',target=time_033; sourceDeck=time
 time_034_s,Please explain one more time.,chûai à-thí-baai ìik khráng dâai mái,ช่วยอธิบายอีกครั้งได้ไหม,'please/help' 'explain' 'again' 'one time' 'can?',target=time_034; sourceDeck=time
-time_035_s,I have been waiting for a long time.,chǎn raw maa naan láew,ฉันรอมานานแล้ว,'I' 'wait' 'come (continuative marker)' 'long time' 'already',target=time_035; sourceDeck=time
+time_035_s,I have been waiting for a long time.,phǒm raw maa naan láew,ผมรอมานานแล้ว,'I' 'wait' 'come (continuative marker)' 'long time' 'already',target=time_035; sourceDeck=time
 time_036_s,Please wait for a short time.,raw mâi naan ná,รอไม่นานนะ,'wait' 'not' 'long' '(softener particle)',target=time_036; sourceDeck=time
 time_037_s,What time should we meet tomorrow?,phrûng-níi rao nát gan gìi moong,พรุ่งนี้เรานัดกันกี่โมง,'tomorrow' 'we' 'make appointment/meet' 'together' 'what time',target=time_037; sourceDeck=time
 time_038_s,Excuse me what time is it now?,khǒ-thôot khráp ton-níi gìi moong láew,ขอโทษครับ ตอนนี้กี่โมงแล้ว,'sorry/excuse me' '(polite male particle)' 'now' 'what time' 'already',target=time_038; sourceDeck=time

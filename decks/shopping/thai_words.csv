@@ -12,7 +12,7 @@ shopping_011,receipt,bai set,ใบเสร็จ,'document' 'finished',Used fo
 shopping_012,change (money),ngeen thawn,เงินทอน,'money' 'return',Change you receive
 shopping_013,do you have...,mii ... mái,มี ... ไหม,'have' '...' 'question',Very useful pattern
 shopping_014,do you have this,mii an níi mái,มีอันนี้ไหม,'have' 'thing' 'this' 'question',Used while pointing
-shopping_015,i want to buy,chǎn yàak súeue,ฉันอยากซื้อ,'I' 'want' 'buy',Polite but natural
+shopping_015,i want to buy,phǒm yàak súeue,ผมอยากซื้อ,'I' 'want' 'buy',Polite but natural
 shopping_016,i don’t want to buy,mâi súeue,ไม่ซื้อ,'not' 'buy',Simple refusal
 shopping_017,just looking,doo gàwn,ดูก่อน,'look' 'first',Used to avoid pressure
 shopping_018,too expensive,phaeng pai,แพงไป,'expensive' 'too much',Common phrase

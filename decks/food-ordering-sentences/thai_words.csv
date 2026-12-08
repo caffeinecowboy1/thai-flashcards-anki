@@ -3,18 +3,18 @@ food_001_s,The food at this shop is cheap and delicious.,aa-hǎan ráan níi th�
 food_002_s,Do you want to drink water or tea?,khun jà dùuem náam rǔe chaa,คุณจะดื่มน้ำหรือชา,'you' 'will' 'drink' 'water' 'or' 'tea',target=food_002; sourceDeck=food-ordering
 food_004_s,Can I see the menu please?,khǒ duu mee-nuu nòi dâai mái,ขอดูเมนูหน่อยได้ไหม,'request' 'look at' 'menu' 'a little (polite softener)' 'can?',target=food_004; sourceDeck=food-ordering
 food_005_s,Can I have one more plate of rice?,khǒ khâao phoem ìik jaan dâai mái,ขอข้าวเพิ่มอีกจานได้ไหม,'request' 'rice' 'add/increase' 'another' 'plate' 'can?',target=food_005; sourceDeck=food-ordering
-food_006_s,I usually order chicken with rice at this shop.,bpòk-gà-dtìi chǎn sàng gài gàp khâao thîi ráan níi,ปกติฉันสั่งไก่กับข้าวที่ร้านนี้,'usually' 'I' 'order' 'chicken' 'with' 'rice' 'at' 'shop' 'this',target=food_006; sourceDeck=food-ordering
+food_006_s,I usually order chicken with rice at this shop.,bpòk-gà-dtìi phǒm sàng gài gàp khâao thîi ráan níi,ปกติผมสั่งไก่กับข้าวที่ร้านนี้,'usually' 'I' 'order' 'chicken' 'with' 'rice' 'at' 'shop' 'this',target=food_006; sourceDeck=food-ordering
 food_007_s,This dish has pork right?,jaan níi sài mǔu châi mái,จานนี้ใส่หมูใช่ไหม,'plate/dish' 'this' 'add/include' 'pork' 'right?',target=food_007; sourceDeck=food-ordering
-food_008_s,I do not eat beef.,chǎn mâi gin núeua,ฉันไม่กินเนื้อ,'I' 'not' 'eat' 'beef/meat',target=food_008; sourceDeck=food-ordering
-food_009_s,Today I want grilled fish.,wan-níi chǎn yàak gin plaa yâang,วันนี้ฉันอยากกินปลาย่าง,'today' 'I' 'want' 'eat' 'fish' 'grilled',target=food_009; sourceDeck=food-ordering
+food_008_s,I do not eat beef.,phǒm mâi gin núeua,ผมไม่กินเนื้อ,'I' 'not' 'eat' 'beef/meat',target=food_008; sourceDeck=food-ordering
+food_009_s,Today I want grilled fish.,wan-níi phǒm yàak gin plaa yâang,วันนี้ผมอยากกินปลาย่าง,'today' 'I' 'want' 'eat' 'fish' 'grilled',target=food_009; sourceDeck=food-ordering
 food_010_s,Please add more vegetables.,chûai sài phàk phoem nòi,ช่วยใส่ผักเพิ่มหน่อย,'please/help' 'add/include' 'vegetables' 'more' 'a little (polite)',target=food_010; sourceDeck=food-ordering
 food_011_s,This soup is really delicious.,súp níi à-ròi mâak jing jing,ซุปนี้อร่อยมากจริงๆ,'soup' 'this' 'delicious' 'very' 'truly/really',target=food_011; sourceDeck=food-ordering
 food_012_s,That shop is cheap but not delicious.,ráan nán thùuk tàe mâi à-ròi,ร้านนั้นถูกแต่ไม่อร่อย,'shop' 'that' 'cheap' 'but' 'not' 'delicious',target=food_012; sourceDeck=food-ordering
 food_013_s,Tom yum here is very spicy.,dtôm-yam thîi-níi phèt mâak,ต้มยำที่นี่เผ็ดมาก,'tom yum' 'here' 'spicy' 'very',target=food_013; sourceDeck=food-ordering
 food_014_s,Can you make it not spicy?,tham mâi phèt dâai mái,ทำไม่เผ็ดได้ไหม,'make/do' 'not' 'spicy' 'can?',target=food_014; sourceDeck=food-ordering
-food_015_s,For me a little spicy is enough.,sǎm-ràp chǎn phèt nít nòi gô phoo,สำหรับฉันเผ็ดนิดหน่อยก็พอ,'for' 'I/me' 'spicy' 'a little' 'also/just' 'enough',target=food_015; sourceDeck=food-ordering
+food_015_s,For me a little spicy is enough.,sǎm-ràp phǒm phèt nít nòi gô phoo,สำหรับผมเผ็ดนิดหน่อยก็พอ,'for' 'I/me' 'spicy' 'a little' 'also/just' 'enough',target=food_015; sourceDeck=food-ordering
 food_016_s,This papaya salad is very spicy.,sôm-dtam jaan níi phèt mâak,ส้มตำจานนี้เผ็ดมาก,'som tam/papaya salad' 'dish' 'this' 'spicy' 'very',target=food_016; sourceDeck=food-ordering
-food_017_s,I looked at the menu and said I want this one.,chǎn duu mee-nuu láew bòk wâa ao an níi,ฉันดูเมนูแล้วบอกว่าเอาอันนี้,'I' 'look at' 'menu' 'already' 'say/tell' 'that' 'take' 'this one',target=food_017; sourceDeck=food-ordering
+food_017_s,I looked at the menu and said I want this one.,phǒm duu mee-nuu láew bòk wâa ao an níi,ผมดูเมนูแล้วบอกว่าเอาอันนี้,'I' 'look at' 'menu' 'already' 'say/tell' 'that' 'take' 'this one',target=food_017; sourceDeck=food-ordering
 food_018_s,No cilantro please I do not want it.,phàk-chii mâi ao ná khráp,ผักชีไม่เอานะครับ,'cilantro' 'not' 'take/want' 'okay?' '(polite male particle)',target=food_018; sourceDeck=food-ordering
 food_019_s,How much is this dish?,jaan níi thâo-rài,จานนี้เท่าไร,'dish' 'this' 'how much?',target=food_019; sourceDeck=food-ordering
 food_020_s,Can I have another glass of cold water please?,khǒ náam yen ìik gâew nòi dâai mái,ขอน้ำเย็นอีกแก้วหน่อยได้ไหม,'request' 'water' 'cold' 'another' 'glass' 'a little (polite)' 'can?',target=food_020; sourceDeck=food-ordering
@@ -28,9 +28,9 @@ food_027_s,Can I have a knife for the steak?,khǒ mîit sǎm-ràp hǎn sà-dték
 food_028_s,I dropped my fork can I get another one?,sôm tòk khǒ ìik khan dâai mái,ส้อมตก ขออีกคันได้ไหม,'fork' 'fall/drop' 'request' 'another' '(classifier for handle utensils)' 'can?',target=food_028; sourceDeck=food-ordering
 food_029_s,This soup is hot please give me a spoon.,súp níi rón khǒ cháawn nòi,ซุปนี้ร้อน ขอช้อนหน่อย,'soup' 'this' 'hot' 'request' 'spoon' 'a little (polite)',target=food_029; sourceDeck=food-ordering
 food_030_s,Do you have chopsticks?,mii dtà-gìap mái,มีตะเกียบไหม,'have' 'chopsticks' '?',target=food_030; sourceDeck=food-ordering
-food_031_s,I want fried rice with egg.,chǎn ao khâao-phàt sài khài,ฉันเอาข้าวผัดใส่ไข่,'I' 'take/want' 'fried rice' 'add/include' 'egg',target=food_031; sourceDeck=food-ordering
+food_031_s,I want fried rice with egg.,phǒm ao khâao-phàt sài khài,ผมเอาข้าวผัดใส่ไข่,'I' 'take/want' 'fried rice' 'add/include' 'egg',target=food_031; sourceDeck=food-ordering
 food_032_s,Can I have one Thai omelette please?,khǒ khài-jìao nùeng jaan dâai mái,ขอไข่เจียวหนึ่งจานได้ไหม,'request' 'omelette' 'one' 'plate' 'can?',target=food_032; sourceDeck=food-ordering
-food_033_s,The pork noodles at this shop are my favorite.,gǔai-dtǐao mǔu ráan níi bpen mee-nuu bpròot khǒng chǎn,ก๋วยเตี๋ยวหมูร้านนี้เป็นเมนูโปรดของฉัน,'noodles' 'pork' 'shop' 'this' 'is' 'menu/dish' 'favorite' 'of' 'I/me',target=food_033; sourceDeck=food-ordering
-food_034_s,My friend ordered beef noodles.,phûean khǒng chǎn sàng gǔai-dtǐao núeua,เพื่อนของฉันสั่งก๋วยเตี๋ยวเนื้อ,'friend' 'of' 'I/me' 'order' 'noodles' 'beef',target=food_034; sourceDeck=food-ordering
+food_033_s,The pork noodles at this shop are my favorite.,gǔai-dtǐao mǔu ráan níi bpen mee-nuu bpròot khǒng phǒm,ก๋วยเตี๋ยวหมูร้านนี้เป็นเมนูโปรดของผม,'noodles' 'pork' 'shop' 'this' 'is' 'menu/dish' 'favorite' 'of' 'I/me',target=food_033; sourceDeck=food-ordering
+food_034_s,My friend ordered beef noodles.,phûean khǒng phǒm sàng gǔai-dtǐao núeua,เพื่อนของผมสั่งก๋วยเตี๋ยวเนื้อ,'friend' 'of' 'I/me' 'order' 'noodles' 'beef',target=food_034; sourceDeck=food-ordering
 food_035_s,Can you change it to chicken instead?,bplìan bpen gài dâai mái,เปลี่ยนเป็นไก่ได้ไหม,'change' 'to/become' 'chicken' 'can?',target=food_035; sourceDeck=food-ordering
-food_036_s,For lunch I usually eat rice with curry.,mue-thîiang chǎn mâk gin khâao gàp gaeng,มื้อเที่ยงฉันมักกินข้าวกับแกง,'midday meal/lunch' 'I' 'usually' 'eat' 'rice' 'with' 'curry',target=food_036; sourceDeck=food-ordering
+food_036_s,For lunch I usually eat rice with curry.,mue-thîiang phǒm mâk gin khâao gàp gaeng,มื้อเที่ยงผมมักกินข้าวกับแกง,'midday meal/lunch' 'I' 'usually' 'eat' 'rice' 'with' 'curry',target=food_036; sourceDeck=food-ordering

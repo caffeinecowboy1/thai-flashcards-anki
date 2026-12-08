@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Eye, LogOut, Pin, Play, RotateCcw, Volume2 } from 'lucide-react'
+import { Archive, ArchiveRestore, Eye, LogOut, Pin, Play, RotateCcw, Volume2 } from 'lucide-react'
 import './App.css'
 import { loadDecks } from './decks/registry'
 import { getDeckStats } from './srs/queue'
@@ -24,18 +24,22 @@ function App() {
   const dailyNewLimit = useStudyStore((state) => state.dailyNewLimit)
   const [selectedDeckId, setSelectedDeckId] = useState<string | null>(null)
   const [showAnswer, setShowAnswer] = useState(false)
+  const [showArchivedDecks, setShowArchivedDecks] = useState(false)
   const [dailyNewLimitDraft, setDailyNewLimitDraft] = useState(() => String(dailyNewLimit))
   const audioRef = useRef<HTMLAudioElement | null>(null)
+  const deckViewButtonRef = useRef<HTMLButtonElement | null>(null)
 
   const shuffleSessions = useStudyStore((state) => state.shuffleSessions)
   const studyDirection = useStudyStore((state) => state.studyDirection)
   const pinnedDeckIds = useStudyStore((state) => state.pinnedDeckIds)
+  const archivedDeckIds = useStudyStore((state) => state.archivedDeckIds)
   const progressByDeck = useStudyStore((state) => state.progressByDeck)
   const session = useStudyStore((state) => state.session)
   const setDailyNewLimit = useStudyStore((state) => state.setDailyNewLimit)
   const setShuffleSessions = useStudyStore((state) => state.setShuffleSessions)
   const setStudyDirection = useStudyStore((state) => state.setStudyDirection)
   const toggleDeckPinned = useStudyStore((state) => state.toggleDeckPinned)
+  const setDeckArchived = useStudyStore((state) => state.setDeckArchived)
   const startSession = useStudyStore((state) => state.startSession)
   const rateCard = useStudyStore((state) => state.rateCard)
   const endSession = useStudyStore((state) => state.endSession)
@@ -59,6 +63,16 @@ function App() {
 
     return [...pinnedDecks, ...decks.filter((deck) => !pinnedDeckIdSet.has(deck.id))]
   }, [decks, pinnedDeckIds])
+
+  const archivedDeckIdSet = new Set(archivedDeckIds)
+  const activeDecks = orderedDecks.filter((deck) => !archivedDeckIdSet.has(deck.id))
+  const archivedDecks = decks.filter((deck) => archivedDeckIdSet.has(deck.id))
+  const visibleDecks = showArchivedDecks ? archivedDecks : activeDecks
+
+  const handleDeckArchive = (deckId: string, archived: boolean) => {
+    setDeckArchived(deckId, archived)
+    deckViewButtonRef.current?.focus()
+  }
 
   const handleStart = (deck: Deck) => {
     setSelectedDeckId(deck.id)
@@ -161,54 +175,97 @@ function App() {
       )}
 
       {!session && (
-        <section className="deck-grid">
-          {orderedDecks.map((deck) => {
-            const stats = getDeckStats(deck, progressByDeck[deck.id])
-            const isPinned = pinnedDeckIds.includes(deck.id)
-            return (
-              <article key={deck.id} className="panel deck-card">
-                <div className="deck-card-header">
-                  <h2>{deck.title}</h2>
-                  <button
-                    className={`secondary pin-toggle${isPinned ? ' active' : ''}`}
-                    type="button"
-                    onClick={() => toggleDeckPinned(deck.id)}
-                    aria-pressed={isPinned}
-                    aria-label={`${isPinned ? 'Unpin' : 'Pin'} ${deck.title}`}
-                  >
-                    <Pin size={16} aria-hidden="true" />
-                    {isPinned ? 'Pinned' : 'Pin'}
+        <section aria-labelledby="deck-list-heading">
+          <div className="deck-list-header">
+            <h2 id="deck-list-heading">{showArchivedDecks ? 'Archived Decks' : 'Active Decks'}</h2>
+            <button
+              ref={deckViewButtonRef}
+              className="secondary"
+              type="button"
+              onClick={() => setShowArchivedDecks((show) => !show)}
+            >
+              {showArchivedDecks ? 'View Active Decks' : `View Archived Decks (${archivedDecks.length})`}
+            </button>
+          </div>
+          {visibleDecks.length === 0 ? (
+            <p className="muted">{showArchivedDecks ? 'No archived decks.' : 'No active decks.'}</p>
+          ) : null}
+          <div className="deck-grid">
+            {visibleDecks.map((deck) => {
+              if (showArchivedDecks) {
+                return (
+                  <article key={deck.id} className="panel deck-card">
+                    <h3>{deck.title}</h3>
+                    <p>{deck.description}</p>
+                    <button
+                      className="secondary"
+                      type="button"
+                      onClick={() => handleDeckArchive(deck.id, false)}
+                      aria-label={`Restore ${deck.title}`}
+                    >
+                      <ArchiveRestore size={16} aria-hidden="true" />
+                      Restore
+                    </button>
+                  </article>
+                )
+              }
+
+              const stats = getDeckStats(deck, progressByDeck[deck.id])
+              const isPinned = pinnedDeckIds.includes(deck.id)
+              return (
+                <article key={deck.id} className="panel deck-card">
+                  <div className="deck-card-header">
+                    <h3>{deck.title}</h3>
+                    <button
+                      className={`secondary pin-toggle${isPinned ? ' active' : ''}`}
+                      type="button"
+                      onClick={() => toggleDeckPinned(deck.id)}
+                      aria-pressed={isPinned}
+                      aria-label={`${isPinned ? 'Unpin' : 'Pin'} ${deck.title}`}
+                    >
+                      <Pin size={16} aria-hidden="true" />
+                      {isPinned ? 'Pinned' : 'Pin'}
+                    </button>
+                  </div>
+                  <p>{deck.description}</p>
+                  <div className="stats-row">
+                    <span>{stats.due} due</span>
+                    <span>{Math.min(stats.newCards, dailyNewLimit)} new today</span>
+                    <span>{stats.newCards} new remaining</span>
+                    <span>{stats.total} total</span>
+                  </div>
+                  <button className="primary" onClick={() => handleStart(deck)}>
+                    <Play size={16} aria-hidden="true" />
+                    Start Session
                   </button>
-                </div>
-                <p>{deck.description}</p>
-                <div className="stats-row">
-                  <span>{stats.due} due</span>
-                  <span>{Math.min(stats.newCards, dailyNewLimit)} new today</span>
-                  <span>{stats.newCards} new remaining</span>
-                  <span>{stats.total} total</span>
-                </div>
-                <button className="primary" onClick={() => handleStart(deck)}>
-                  <Play size={16} aria-hidden="true" />
-                  Start Session
-                </button>
-                <button
-                  className="danger"
-                  onClick={() => {
-                    const confirmed = window.confirm(
-                      `Reset all progress for "${deck.title}"? This cannot be undone.`,
-                    )
-                    if (!confirmed) {
-                      return
-                    }
-                    resetDeckProgress(deck.id)
-                  }}
-                >
-                  <RotateCcw size={16} aria-hidden="true" />
-                  Reset Deck Progress
-                </button>
-              </article>
-            )
-          })}
+                  <button
+                    className="secondary"
+                    type="button"
+                    onClick={() => handleDeckArchive(deck.id, true)}
+                    aria-label={`Archive ${deck.title}`}
+                  >
+                    <Archive size={16} aria-hidden="true" />
+                    Archive
+                  </button>
+                  <button
+                    className="danger"
+                    onClick={() => {
+                      const confirmed = window.confirm(
+                        `Reset all progress for "${deck.title}"? This cannot be undone.`,
+                      )
+                      if (!confirmed) {
+                        return
+                      }
+                      resetDeckProgress(deck.id)
+                    }}
+                  >
+                    <RotateCcw size={16} aria-hidden="true" />
+                    Reset Deck Progress
+                  </button>
+                </article>
+              )
+            })}
+          </div>
         </section>
       )}
 

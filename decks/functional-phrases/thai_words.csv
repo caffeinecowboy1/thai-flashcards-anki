@@ -8,15 +8,15 @@ func_009,never mind,châang man,ช่างมัน,'leave it',"Casual, less p
 func_011,just a moment,dtawn níi nít nòi,ตอนนี้นิดหน่อย,'now' 'a little',Short wait
 func_012,hold on,raw gàwn,รอก่อน,'wait' 'before',Common phrase
 func_013,can you...,khun ... dâi mái,คุณ ... ได้ไหม,'you' '...' 'can' 'question',General request pattern
-func_014,can i...,chǎn ... dâi mái,ฉัน ... ได้ไหม,'I' '...' 'can' 'question',Polite request
-func_015,i would like...,chǎn yàak...,ฉันอยาก...,'I' 'want',Used for requests
+func_014,can i...,phǒm ... dâi mái,ผม ... ได้ไหม,'I' '...' 'can' 'question',Polite request
+func_015,i would like...,phǒm yàak...,ผมอยาก...,'I' 'want',Used for requests
 func_016,i don’t understand,mâi khâo jai,ไม่เข้าใจ,'not' 'understand',Very important
 func_017,please repeat,phûut ìik kráng,พูดอีกครั้ง,'speak' 'again' 'time',Ask for repetition
 func_018,please speak slowly,phûut cháa cháa nòi,พูดช้าๆหน่อย,'speak' 'slow slow' 'a little',Very useful
 func_019,what does this mean,an níi mǎai khwaam wâa à-rai,อันนี้หมายความว่าอะไร,'this' 'means' 'that' 'what',Useful learning phrase
 func_020,how do you say...,phûut wâa yàang-rai,พูดว่าอย่างไร,'speak' 'that' 'how',Ask for translation
 func_021,what is this,an níi khue à-rai,อันนี้คืออะไร,'this' 'is' 'what',Pointing at things
-func_023,i don’t think so,chǎn mâi khít wâa châi,ฉันไม่คิดว่าใช่,'I' 'not think' 'that' 'yes',Soft disagreement
+func_023,i don’t think so,phǒm mâi khít wâa châi,ผมไม่คิดว่าใช่,'I' 'not think' 'that' 'yes',Soft disagreement
 func_030,okay,ok / dâi,โอเค / ได้,'ok' / 'can',Used constantly
 func_031,that’s fine,dâi,ได้,'can / okay',Accepting something
 func_032,not okay,mâi dâi,ไม่ได้,'not' 'can',Refusal

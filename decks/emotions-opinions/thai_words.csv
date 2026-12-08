@@ -14,19 +14,19 @@ emotion_013,worried,pen hùang,เป็นห่วง,'be' 'concerned',Used fo
 emotion_014,scared,glua,กลัว,'fear',General fear
 emotion_015,feel good,rúe-sùek dii,รู้สึกดี,'feel' 'good',General positive feeling
 emotion_016,feel bad,rúe-sùek mâi dii,รู้สึกไม่ดี,'feel' 'not good',General negative feeling
-emotion_017,i like it,chǎn châwp,ฉันชอบ,'I' 'like',Very common
-emotion_018,i really like it,chǎn châwp mâak,ฉันชอบมาก,'I' 'like' 'very',Stronger
-emotion_019,i love it,chǎn rák,ฉันรัก,'I' 'love',Used more seriously
-emotion_020,i don’t like it,chǎn mâi châwp,ฉันไม่ชอบ,'I' 'not' 'like',Negation
-emotion_021,i hate it,chǎn glìat,ฉันเกลียด,'I' 'hate',Strong dislike
+emotion_017,i like it,phǒm châwp,ผมชอบ,'I' 'like',Very common
+emotion_018,i really like it,phǒm châwp mâak,ผมชอบมาก,'I' 'like' 'very',Stronger
+emotion_019,i love it,phǒm rák,ผมรัก,'I' 'love',Used more seriously
+emotion_020,i don’t like it,phǒm mâi châwp,ผมไม่ชอบ,'I' 'not' 'like',Negation
+emotion_021,i hate it,phǒm glìat,ผมเกลียด,'I' 'hate',Strong dislike
 emotion_022,it’s good,dii,ดี,'good',General positive
 emotion_023,it’s very good,dii mâak,ดีมาก,'good' 'very',Common phrase
 emotion_024,it’s bad,mâi dii,ไม่ดี,'not' 'good',General negative
 emotion_025,it’s interesting,nâa sǒn-jai,น่าสนใจ,'worthy' 'interest',Used often
 emotion_026,it’s fun,sà-nùk,สนุก,'fun',Very common Thai word
 emotion_027,it’s not fun,mâi sà-nùk,ไม่สนุก,'not' 'fun',Opposite
-emotion_029,i think,chǎn khít wâa,ฉันคิดว่า,'I' 'think' 'that',Opinion starter
-emotion_030,in my opinion,sǎm-ràp chǎn,สำหรับฉัน,'for' 'me',Used to express opinion
+emotion_029,i think,phǒm khít wâa,ผมคิดว่า,'I' 'think' 'that',Opinion starter
+emotion_030,in my opinion,sǎm-ràp phǒm,สำหรับผม,'for' 'me',Used to express opinion
 emotion_031,maybe,àat jà,อาจจะ,'might',Uncertainty
 emotion_032,probably,nâa jà,น่าจะ,'likely',Stronger than maybe
 emotion_033,of course,nâe-nawn,แน่นอน,'sure' '(emphasis)',Confident response

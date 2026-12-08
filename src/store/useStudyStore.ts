@@ -10,6 +10,7 @@ type PersistedState = {
   shuffleSessions: boolean
   studyDirection: StudyDirection
   pinnedDeckIds: string[]
+  archivedDeckIds: string[]
   progressByDeck: Record<string, DeckProgress>
 }
 
@@ -19,6 +20,7 @@ type StudyStore = PersistedState & {
   setShuffleSessions: (value: boolean) => void
   setStudyDirection: (value: StudyDirection) => void
   toggleDeckPinned: (deckId: string) => void
+  setDeckArchived: (deckId: string, archived: boolean) => void
   startSession: (deck: Deck) => void
   rateCard: (deck: Deck, cardId: string, rating: CardRating) => void
   endSession: () => void
@@ -38,11 +40,12 @@ const defaultStats = () => ({
 export const useStudyStore = create<StudyStore>()(
   persist(
     (set, get) => ({
-      version: 3,
+      version: 4,
       dailyNewLimit: 12,
       shuffleSessions: true,
       studyDirection: 'thaiToEnglish',
       pinnedDeckIds: [],
+      archivedDeckIds: [],
       progressByDeck: {},
       session: null,
       setDailyNewLimit: (value) => {
@@ -65,7 +68,22 @@ export const useStudyStore = create<StudyStore>()(
           }
         })
       },
+      setDeckArchived: (deckId, archived) => {
+        set((state) => {
+          if (state.archivedDeckIds.includes(deckId) === archived) {
+            return state
+          }
+          return {
+            archivedDeckIds: archived
+              ? [...state.archivedDeckIds, deckId]
+              : state.archivedDeckIds.filter((id) => id !== deckId),
+          }
+        })
+      },
       startSession: (deck) => {
+        if (get().archivedDeckIds.includes(deck.id)) {
+          return
+        }
         const shuffle = get().shuffleSessions
         const studyDirection = get().studyDirection
         const queue = buildDeckQueue(
@@ -151,6 +169,7 @@ export const useStudyStore = create<StudyStore>()(
         shuffleSessions: state.shuffleSessions,
         studyDirection: state.studyDirection,
         pinnedDeckIds: state.pinnedDeckIds,
+        archivedDeckIds: state.archivedDeckIds,
         progressByDeck: state.progressByDeck,
       }),
       merge: (persisted, current) => {
@@ -163,6 +182,9 @@ export const useStudyStore = create<StudyStore>()(
           pinnedDeckIds: Array.isArray(persistedState?.pinnedDeckIds)
             ? persistedState.pinnedDeckIds
             : current.pinnedDeckIds,
+          archivedDeckIds: Array.isArray(persistedState?.archivedDeckIds)
+            ? persistedState.archivedDeckIds
+            : current.archivedDeckIds,
         }
       },
     },
