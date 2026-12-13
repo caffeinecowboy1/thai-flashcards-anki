@@ -9,6 +9,7 @@ export type Flashcard = {
   thai: string
   literal?: string
   note?: string
+  example?: { thai: string; english: string }
   audioFile?: string
 }
 

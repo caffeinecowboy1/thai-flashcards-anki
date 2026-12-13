@@ -1,101 +1,101 @@
-id,english,romanized,thai,note
-spoken_thai_001,then / so / also,gâw,ก็,Links ideas. Its meaning depends on the sentence.
-spoken_thai_002,at / place / that,thîi,ที่,Also links a noun to a clause that describes it.
-spoken_thai_003,that / say,wâa,ว่า,Introduces what someone says or thinks.
-spoken_thai_004,will / going to,jà,จะ,
-spoken_thai_005,not,mâi,ไม่,Use before a verb or adjective.
-spoken_thai_006,particle that softens or adds emphasis,ná,นะ,"Common in requests, reminders, and suggestions."
-spoken_thai_007,it,man,มัน,Can sound rude if you use it for a person. It can also mean “oily” or “fun.”
-spoken_thai_008,be / know how to,pen,เป็น,"After an action such as swimming, means “know how to.”"
-spoken_thai_009,already / then,láew,แล้ว,"After a verb, often shows completion."
-spoken_thai_010,get / can / did,dâai,ได้,"After a verb, often means “can.” Before a verb, it can mark a past action."
-spoken_thai_011,have / there is,mii,มี,
-spoken_thai_012,go / away,pai,ไป,
-spoken_thai_013,polite particle (men),khráp,ครับ,Often pronounced kháp in casual speech.
-spoken_thai_014,we / I,rao,เรา,Can mean “I” in casual speech.
-spoken_thai_015,this,níi,นี้,Typically follows a noun or classifier.
-spoken_thai_016,come / toward here,maa,มา,
-spoken_thai_017,act of / process of,gaan,การ,"Before a verb, forms a noun for the action."
-spoken_thai_018,in / inside,nai,ใน,
-spoken_thai_019,this / here (casual),nîa,เนี่ย,Points something out or adds emphasis in speech.
-spoken_thai_020,is / means,khuue,คือ,Use to identify or explain something.
-spoken_thai_021,person / people,khon,คน,Also the classifier for people.
-spoken_thai_022,of / belonging to / thing,khǎawng,ของ,
-spoken_thai_023,give / let / for,hâi,ให้,Can show who gets something or who does an action.
-spoken_thai_024,so / at all / past,loeey,เลย,"After a negative, often means “at all.”"
-spoken_thai_025,I (men) / hair,phǒm,ผม,A polite first-person pronoun for men.
-spoken_thai_026,together / each other,gan,กัน,Can also mean “prevent” or “keep apart.”
-spoken_thai_027,what / anything,à-rai,อะไร,
-spoken_thai_028,type / style / like,bàep,แบบ,Common in speech when describing or giving an example.
-spoken_thai_029,must / need to,tâawng,ต้อง,
-spoken_thai_030,do / make,tham,ทำ,
-spoken_thai_031,but / only,tàe,แต่,
-spoken_thai_032,with / and,gàp,กับ,
-spoken_thai_033,state / quality / meaning,khwaam,ความ,"Before a verb or adjective, often forms an abstract noun."
-spoken_thai_034,way / kind,yàang,อย่าง,"Before an adjective, can form an adverb."
-spoken_thai_035,yes / be right,châi,ใช่,
-spoken_thai_036,stay / be at,yùu,อยู่,"After a verb, can show an action in progress."
-spoken_thai_037,story / matter / topic,rûeang,เรื่อง,
-spoken_thai_038,if,thâa,ถ้า,
-spoken_thai_039,or,rǔue,หรือ,"In casual questions it often sounds like เหรอ."
-spoken_thai_040,polite particle for questions (women),khá,คะ,Also used to call someone politely.
-spoken_thai_041,still / yet,yang,ยัง,
-spoken_thai_042,he / she / they,khǎo,เขา,"Often pronounced kháo when it means “he,” “she,” or “they.” Khǎo also means “mountain.”"
-spoken_thai_043,body / self,tua,ตัว,Also a classifier for animals and some objects.
-spoken_thai_044,you,khun,คุณ,Also a polite title before a name.
-spoken_thai_045,because / pleasant to hear,phráw,เพราะ,
-spoken_thai_046,with / too,dûai,ด้วย,"At the end of a request, can make it more polite."
-spoken_thai_047,very / a lot,mâak,มาก,
-spoken_thai_048,that,nán,นั้น,Typically follows a noun or classifier.
-spoken_thai_049,tell,bàawk,บอก,
-spoken_thai_050,from / leave,jàak,จาก,
-spoken_thai_051,take / want,ao,เอา,Common when choosing or ordering something.
-spoken_thai_052,polite particle for statements (women),khâ,ค่ะ,
-spoken_thai_053,rise / up,khûen,ขึ้น,"After some verbs or adjectives, shows an increase."
-spoken_thai_054,reach / until / about,thǔeng,ถึง,
-spoken_thai_055,casual final particle,à,อ่ะ,Can soften a statement or add emphasis.
-spoken_thai_056,how / see? (casual),ngai,ไง,Short form of ยังไง. Can also add emphasis at the end of a sentence.
-spoken_thai_057,enter / go in,khâo,เข้า,
-spoken_thai_058,item / one,an,อัน,A general classifier for objects.
-spoken_thai_059,true / real / really,jing,จริง,
-spoken_thai_060,day,wan,วัน,
-spoken_thai_061,good / well,dii,ดี,
-spoken_thai_062,this / here,nîi,นี่,Can stand alone to point out a thing or get attention.
-spoken_thai_063,person who…,phûu,ผู้,Often comes before a verb to refer to the person who does it.
-spoken_thai_064,know,rúu,รู้,
-spoken_thai_065,speak / say,phûut,พูด,
-spoken_thai_066,use / spend,chái,ใช้,
-spoken_thai_067,look / watch / seem,duu,ดู,
-spoken_thai_068,like / the same as,mǔean,เหมือน,
-spoken_thai_069,uh / um,òoe,เอ่อ,A hesitation sound.
-spoken_thai_070,way / route / via,thaang,ทาง,
-spoken_thai_071,think,khít,คิด,
-spoken_thai_072,go out / take out,àawk,ออก,
-spoken_thai_073,see,hěn,เห็น,
-spoken_thai_074,happen / be born,gòet,เกิด,
-spoken_thai_075,time / part / when,taawn,ตอน,
-spoken_thai_076,oneself / in person,eeng,เอง,"Can also limit a quantity, as in “only this much.”"
-spoken_thai_077,again / another / more,ìik,อีก,
-spoken_thai_078,may / might,àat,อาจ,
-spoken_thai_079,yeah / uh-huh,ooe,เออ,Casual. Use with people you know well.
-spoken_thai_080,one (casual),nueng,นึง,"A common spoken form of หนึ่ง (nùeng), especially after a classifier."
-spoken_thai_081,and,láe,และ,
-spoken_thai_082,every / all,thúk,ทุก,Use before a noun or classifier.
-spoken_thai_083,want to,yàak,อยาก,
-spoken_thai_084,polite particle (casual),há,ฮะ,Often used by men as a more casual form of ครับ.
-spoken_thai_085,work / event,ngaan,งาน,
-spoken_thai_086,before / first,gàawn,ก่อน,
-spoken_thai_087,which / who / that,sûeng,ซึ่ง,Links a noun to a clause that describes it.
-spoken_thai_088,yes-or-no question particle (casual),mái,มั้ย,An informal spelling that reflects the common spoken form of ไหม.
-spoken_thai_089,continue / next / per,tàaw,ต่อ,
-spoken_thai_090,you (very informal),mueng,มึง,Can sound insulting. Some close friends use it with each other.
-spoken_thai_091,older sibling / title for an older person,phîi,พี่,"Can also mean “I” or “you,” depending on who is older."
-spoken_thai_092,than / more than,gwàa,กว่า,Follows the word that expresses the quality in a comparison.
-spoken_thai_093,uh / um,àa,อ่า,
-spoken_thai_094,part / portion / as for,sùan,ส่วน,
-spoken_thai_095,rough prefix before a name or noun,âi,ไอ้,Can sound insulting. Close friends sometimes use it as a familiar form of address.
-spoken_thai_096,year,pii,ปี,
-spoken_thai_097,who / anyone,khrai,ใคร,
-spoken_thai_098,worth doing / likely to,nâa,น่า,"Before a verb, can mean “worth doing,” as in “worth reading.”"
-spoken_thai_099,straight / right at / exact,dtrong,ตรง,
-spoken_thai_100,I (very informal),guu,กู,Can sound rude. Some close friends use it with each other.
+id,english,romanized,thai,note,example_thai,example_english
+spoken_thai_001,then / so / also,gâw,ก็,Links ideas. Its meaning depends on the sentence.,ฝนตก เราก็เลยอยู่บ้าน,"It rained, so we stayed home."
+spoken_thai_002,at / place / that,thîi,ที่,Also links a noun to a clause that describes it.,เจอกันที่สถานีนะ,See you at the station.
+spoken_thai_003,that / say,wâa,ว่า,Introduces what someone says or thinks.,เขาบอกว่าจะมาพรุ่งนี้,He said he would come tomorrow.
+spoken_thai_004,will / going to,jà,จะ,,พรุ่งนี้ฉันจะไปตลาด,I'm going to the market tomorrow.
+spoken_thai_005,not,mâi,ไม่,Use before a verb or adjective.,วันนี้ฉันไม่ไปทำงาน,I'm not going to work today.
+spoken_thai_006,particle that softens or adds emphasis,ná,นะ,"Common in requests, reminders, and suggestions.",รอแป๊บนึงนะ,"Wait a second, please."
+spoken_thai_007,it,man,มัน,Can sound rude if you use it for a person. It can also mean “oily” or “fun.”,ระวังนะ มันร้อน,"Careful, it's hot."
+spoken_thai_008,be / know how to,pen,เป็น,"After an action such as swimming, means “know how to.”",ว่ายน้ำเป็นไหม,Do you know how to swim?
+spoken_thai_009,already / then,láew,แล้ว,"After a verb, often shows completion.",กินข้าวแล้ว,I've already eaten.
+spoken_thai_010,get / can / did,dâai,ได้,"After a verb, often means “can.” Before a verb, it can mark a past action.",ที่นี่จ่ายด้วยบัตรได้,You can pay by card here.
+spoken_thai_011,have / there is,mii,มี,,แถวนี้มีร้านขายยาไหม,Is there a pharmacy around here?
+spoken_thai_012,go / away,pai,ไป,,เดี๋ยวไปซื้อกาแฟ,I'm going to get some coffee in a minute.
+spoken_thai_013,polite particle (men),khráp,ครับ,Often pronounced kháp in casual speech.,ขอโทษครับ ห้องน้ำอยู่ไหน,"Excuse me, where's the restroom?"
+spoken_thai_014,we / I,rao,เรา,Can mean “I” in casual speech.,เรากินข้าวด้วยกันไหม,Shall we eat together?
+spoken_thai_015,this,níi,นี้,Typically follows a noun or classifier.,ร้านนี้เปิดทุกวัน,This shop is open every day.
+spoken_thai_016,come / toward here,maa,มา,,เย็นนี้มาที่บ้านฉันได้ไหม,Can you come to my place this evening?
+spoken_thai_017,act of / process of,gaan,การ,"Before a verb, forms a noun for the action.",การนอนให้พอสำคัญมาก,Getting enough sleep is very important.
+spoken_thai_018,in / inside,nai,ใน,,กุญแจอยู่ในกระเป๋า,The keys are in the bag.
+spoken_thai_019,this / here (casual),nîa,เนี่ย,Points something out or adds emphasis in speech.,ร้านเนี่ยคนเยอะตลอดเลย,This place is always crowded.
+spoken_thai_020,is / means,khuue,คือ,Use to identify or explain something.,คนนี้คือพี่สาวฉัน,This is my older sister.
+spoken_thai_021,person / people,khon,คน,Also the classifier for people.,วันนี้คนเยอะจัง,There are so many people here today.
+spoken_thai_022,of / belonging to / thing,khǎawng,ของ,,นี่คือกระเป๋าของฉัน,This is my bag.
+spoken_thai_023,give / let / for,hâi,ให้,Can show who gets something or who does an action.,ช่วยเปิดประตูให้หน่อยได้ไหม,Could you open the door for me?
+spoken_thai_024,so / at all / past,loeey,เลย,"After a negative, often means “at all.”",วันนี้ไม่หิวเลย,I'm not hungry at all today.
+spoken_thai_025,I (men) / hair,phǒm,ผม,A polite first-person pronoun for men.,ผมขอชาเย็นแก้วนึงครับ,"I'd like an iced Thai tea, please."
+spoken_thai_026,together / each other,gan,กัน,Can also mean “prevent” or “keep apart.”,ไปกินข้าวกันเถอะ,Let's go get something to eat.
+spoken_thai_027,what / anything,à-rai,อะไร,,อยากกินอะไร,What do you want to eat?
+spoken_thai_028,type / style / like,bàep,แบบ,Common in speech when describing or giving an example.,ฉันชอบกาแฟแบบนี้,I like this kind of coffee.
+spoken_thai_029,must / need to,tâawng,ต้อง,,วันนี้ต้องตื่นเช้า,I have to get up early today.
+spoken_thai_030,do / make,tham,ทำ,,กำลังทำอะไรอยู่,What are you doing?
+spoken_thai_031,but / only,tàe,แต่,,ร้านนี้อร่อย แต่แพง,"The food here is good, but it's expensive."
+spoken_thai_032,with / and,gàp,กับ,,เมื่อวานไปกินข้าวกับเพื่อน,I went out to eat with a friend yesterday.
+spoken_thai_033,state / quality / meaning,khwaam,ความ,"Before a verb or adjective, often forms an abstract noun.",ฉันชอบความเงียบตอนเช้า,I like how quiet it is in the morning.
+spoken_thai_034,way / kind,yàang,อย่าง,"Before an adjective, can form an adverb.",กรุณาอ่านอย่างระมัดระวัง,Please read carefully.
+spoken_thai_035,yes / be right,châi,ใช่,,รถคันนี้ใช่ของคุณไหม,Is this your car?
+spoken_thai_036,stay / be at,yùu,อยู่,"After a verb, can show an action in progress.",กำลังกินข้าวอยู่,I'm eating right now.
+spoken_thai_037,story / matter / topic,rûeang,เรื่อง,,ขอคุยเรื่องงานหน่อยได้ไหม,Can we talk about work for a moment?
+spoken_thai_038,if,thâa,ถ้า,,ถ้าฝนตก เราเรียกแท็กซี่กัน,"If it rains, let's call a taxi."
+spoken_thai_039,or,rǔue,หรือ,In casual questions it often sounds like เหรอ.,จะเอาชาหรือกาแฟ,Would you like tea or coffee?
+spoken_thai_040,polite particle for questions (women),khá,คะ,Also used to call someone politely.,อันนี้ราคาเท่าไหร่คะ,How much is this?
+spoken_thai_041,still / yet,yang,ยัง,,ยังไม่พร้อม,I'm not ready yet.
+spoken_thai_042,he / she / they,khǎo,เขา,"Often pronounced kháo when it means “he,” “she,” or “they.” Khǎo also means “mountain.”",เขาอยู่ที่บ้าน,He's at home.
+spoken_thai_043,body / self,tua,ตัว,Also a classifier for animals and some objects.,แมวตัวนั้นน่ารักจัง,That cat is so cute.
+spoken_thai_044,you,khun,คุณ,Also a polite title before a name.,คุณมาจากไหน,Where are you from?
+spoken_thai_045,because / pleasant to hear,phráw,เพราะ,,มาสายเพราะรถติด,I was late because of traffic.
+spoken_thai_046,with / too,dûai,ด้วย,"At the end of a request, can make it more polite.",ฉันขอไปด้วยได้ไหม,Can I come along too?
+spoken_thai_047,very / a lot,mâak,มาก,,วันนี้ร้อนมาก,It's very hot today.
+spoken_thai_048,that,nán,นั้น,Typically follows a noun or classifier.,ร้านนั้นปิดแล้ว,That shop is closed now.
+spoken_thai_049,tell,bàawk,บอก,,ถึงบ้านแล้วบอกด้วยนะ,Let me know when you get home.
+spoken_thai_050,from / leave,jàak,จาก,,ฉันมาจากเชียงใหม่,I'm from Chiang Mai.
+spoken_thai_051,take / want,ao,เอา,Common when choosing or ordering something.,เอาอันนี้ครับ,"I'll take this one, please."
+spoken_thai_052,polite particle for statements (women),khâ,ค่ะ,,ขอบคุณมากค่ะ,Thank you very much.
+spoken_thai_053,rise / up,khûen,ขึ้น,"After some verbs or adjectives, shows an increase.",ราคาขึ้นอีกแล้ว,The price went up again.
+spoken_thai_054,reach / until / about,thǔeng,ถึง,,ถึงบ้านแล้วนะ,I'm home now.
+spoken_thai_055,casual final particle,à,อ่ะ,Can soften a statement or add emphasis.,ไม่รู้เหมือนกันอ่ะ,I don't know either.
+spoken_thai_056,how / see? (casual),ngai,ไง,Short form of ยังไง. Can also add emphasis at the end of a sentence.,แล้วจะกลับบ้านไงล่ะ,So how are you getting home?
+spoken_thai_057,enter / go in,khâo,เข้า,,เข้าไปข้างในได้ไหม,Can I go inside?
+spoken_thai_058,item / one,an,อัน,A general classifier for objects.,ขออันนี้ได้ไหม,Can I have this one?
+spoken_thai_059,true / real / really,jing,จริง,,เรื่องนี้จริงเหรอ,Is this story true?
+spoken_thai_060,day,wan,วัน,,ฉันหยุดวันจันทร์,I have Monday off.
+spoken_thai_061,good / well,dii,ดี,,ร้านนี้บริการดี,The service here is good.
+spoken_thai_062,this / here,nîi,นี่,Can stand alone to point out a thing or get attention.,นี่อะไรเหรอ,What's this?
+spoken_thai_063,person who…,phûu,ผู้,Often comes before a verb to refer to the person who does it.,ผู้ที่จองไว้เข้ามาก่อนได้เลย,Those who have a reservation can come in first.
+spoken_thai_064,know,rúu,รู้,,รู้ไหมว่าร้านนี้ปิดกี่โมง,Do you know what time this shop closes?
+spoken_thai_065,speak / say,phûut,พูด,,ช่วยพูดช้า ๆ หน่อยได้ไหม,Could you speak a little more slowly?
+spoken_thai_066,use / spend,chái,ใช้,,ใช้บัตรได้ไหม,Can I pay by card?
+spoken_thai_067,look / watch / seem,duu,ดู,,เย็นนี้ไปดูหนังกันไหม,Want to see a movie this evening?
+spoken_thai_068,like / the same as,mǔean,เหมือน,,สองอันนี้เหมือนกัน,These two are the same.
+spoken_thai_069,uh / um,òoe,เอ่อ,A hesitation sound.,เอ่อ ห้องน้ำอยู่ตรงไหนครับ,"Uh, where's the restroom?"
+spoken_thai_070,way / route / via,thaang,ทาง,,ทางไปร้านนี้อยู่ตรงไหน,How do I get to this shop?
+spoken_thai_071,think,khít,คิด,,คิดว่าเขาจะมาไหม,Do you think he'll come?
+spoken_thai_072,go out / take out,àawk,ออก,,ออกจากบ้านกี่โมง,What time did you leave home?
+spoken_thai_073,see,hěn,เห็น,,เห็นโทรศัพท์ฉันไหม,Have you seen my phone?
+spoken_thai_074,happen / be born,gòet,เกิด,,เมื่อกี้เกิดอะไรขึ้น,What just happened?
+spoken_thai_075,time / part / when,taawn,ตอน,,โทรมาหาฉันตอนเลิกงานนะ,Call me when you finish work.
+spoken_thai_076,oneself / in person,eeng,เอง,"Can also limit a quantity, as in “only this much.”",ไม่ต้องช่วย เดี๋ยวทำเอง,I can do it myself.
+spoken_thai_077,again / another / more,ìik,อีก,,ขอน้ำอีกแก้วได้ไหม,Can I have another glass of water?
+spoken_thai_078,may / might,àat,อาจ,,พรุ่งนี้ฝนอาจตก,It might rain tomorrow.
+spoken_thai_079,yeah / uh-huh,ooe,เออ,Casual. Use with people you know well.,เออ ลืมโทรกลับเลย,"Oh, right. I forgot to call back."
+spoken_thai_080,one (casual),nueng,นึง,"A common spoken form of หนึ่ง (nùeng), especially after a classifier.",ขอน้ำแก้วนึงครับ,"A glass of water, please."
+spoken_thai_081,and,láe,และ,,ที่ร้านมีชาและกาแฟ,The shop has tea and coffee.
+spoken_thai_082,every / all,thúk,ทุก,Use before a noun or classifier.,ฉันเดินไปทำงานทุกวัน,I walk to work every day.
+spoken_thai_083,want to,yàak,อยาก,,อยากลองร้านนี้,I want to try this place.
+spoken_thai_084,polite particle (casual),há,ฮะ,Often used by men as a more casual form of ครับ.,ขอบคุณฮะ,Thanks.
+spoken_thai_085,work / event,ngaan,งาน,,วันนี้งานเยอะมาก,I have a lot of work today.
+spoken_thai_086,before / first,gàawn,ก่อน,,ล้างมือก่อนกินข้าวนะ,Wash your hands before you eat.
+spoken_thai_087,which / who / that,sûeng,ซึ่ง,Links a noun to a clause that describes it.,ฉันซื้อโต๊ะตัวนี้มา ซึ่งก็ไม่แพงเลย,"I bought this table, which wasn't expensive at all."
+spoken_thai_088,yes-or-no question particle (casual),mái,มั้ย,An informal spelling that reflects the common spoken form of ไหม.,เย็นนี้ว่างมั้ย,Are you free this evening?
+spoken_thai_089,continue / next / per,tàaw,ต่อ,,กินข้าวเสร็จแล้วไปไหนต่อ,Where are we going after we eat?
+spoken_thai_090,you (very informal),mueng,มึง,Can sound insulting. Some close friends use it with each other.,มึงถึงบ้านหรือยัง,Are you home yet?
+spoken_thai_091,older sibling / title for an older person,phîi,พี่,"Can also mean “I” or “you,” depending on who is older.",พี่ชายฉันอยู่กรุงเทพฯ,My older brother lives in Bangkok.
+spoken_thai_092,than / more than,gwàa,กว่า,Follows the word that expresses the quality in a comparison.,วันนี้ร้อนกว่าเมื่อวาน,It's hotter today than yesterday.
+spoken_thai_093,uh / um,àa,อ่า,,อ่า ขอคิดก่อนนะ,"Um, let me think first."
+spoken_thai_094,part / portion / as for,sùan,ส่วน,,ฉันเอาชา ส่วนเขาเอากาแฟ,"I'll have tea, and he'll have coffee."
+spoken_thai_095,rough prefix before a name or noun,âi,ไอ้,Can sound insulting. Close friends sometimes use it as a familiar form of address.,ไอ้บ้า ทำฉันตกใจหมดเลย,"You idiot, you scared me!"
+spoken_thai_096,year,pii,ปี,,ปีหน้าอยากไปเที่ยวเชียงใหม่,I want to visit Chiang Mai next year.
+spoken_thai_097,who / anyone,khrai,ใคร,,ใครโทรมาเมื่อกี้,Who just called?
+spoken_thai_098,worth doing / likely to,nâa,น่า,"Before a verb, can mean “worth doing,” as in “worth reading.”",หนังเรื่องนี้น่าดู,This movie looks worth watching.
+spoken_thai_099,straight / right at / exact,dtrong,ตรง,,เดินตรงไปแล้วเลี้ยวซ้าย,Go straight and turn left.
+spoken_thai_100,I (very informal),guu,กู,Can sound rude. Some close friends use it with each other.,กูถึงบ้านแล้ว,I'm home now.

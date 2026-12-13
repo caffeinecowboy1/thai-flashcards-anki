@@ -63,6 +63,9 @@ Expected CSV columns:
 - words CSV: `id,english,romanized,thai`
 - audio manifest: `id,english,romanized,thai,audio`
 
+To add an example to a card, fill in both `example_thai` and `example_english` in `thai_words.csv`.
+The example starts closed and appears after you reveal the answer.
+
 Audio values support Anki format like `[sound:glue_1.mp3]`.
 
 ## Romanized Thai Tone Marks (Vocab Decks)

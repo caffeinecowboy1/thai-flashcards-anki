@@ -339,6 +339,13 @@ function App() {
                       </button>
                     )
                   )}
+                  {currentCard.example && (
+                    <details key={currentCard.id} className="card-example">
+                      <summary>Example sentence</summary>
+                      <p lang="th" className="thai-script">{currentCard.example.thai}</p>
+                      <p lang="en" className="muted">{currentCard.example.english}</p>
+                    </details>
+                  )}
                 </div>
 
                 <div className="rating-grid">

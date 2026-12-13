@@ -8,6 +8,8 @@ type RawCard = {
   thai: string
   literal?: string
   note?: string
+  example_thai?: string
+  example_english?: string
 }
 
 type RawAudioCard = RawCard & {
@@ -91,15 +93,21 @@ const getAudioLookupForFolder = (folder: string): Record<string, string> => {
   return lookup
 }
 
-const normalizeCard = (row: RawCard, audioUrl?: string): Flashcard => ({
-  id: row.id.trim(),
-  english: row.english.trim(),
-  romanized: row.romanized.trim(),
-  thai: row.thai?.trim() ?? '',
-  literal: row.literal?.trim() || undefined,
-  note: row.note?.trim() || undefined,
-  audioFile: audioUrl,
-})
+const normalizeCard = (row: RawCard, audioUrl?: string): Flashcard => {
+  const exampleThai = row.example_thai?.trim()
+  const exampleEnglish = row.example_english?.trim()
+
+  return {
+    id: row.id.trim(),
+    english: row.english.trim(),
+    romanized: row.romanized.trim(),
+    thai: row.thai?.trim() ?? '',
+    literal: row.literal?.trim() || undefined,
+    note: row.note?.trim() || undefined,
+    example: exampleThai && exampleEnglish ? { thai: exampleThai, english: exampleEnglish } : undefined,
+    audioFile: audioUrl,
+  }
+}
 
 const loadDeckFromFolder = (folder: string): Deck => {
   const cardsPath = `../../decks/${folder}/thai_words.csv`
